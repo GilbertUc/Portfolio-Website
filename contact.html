@@ -6,7 +6,6 @@
     <title>GNG-Tech</title>
     <link rel="shortcut icon" href="images/logotop.png" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="contact.css">
 </head>
 <body>
     <!-- NavBar Section -->
@@ -14,7 +13,12 @@
         <a href="#" class="logo">
             <img src="images/logo.png" alt="GNG-Tech Logo">
         </a>
-        <nav>
+        <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="main-nav">
             <ul class="nav_links">
                 <li><a href="index.html#hero">Home</a></li>
                 <li><a href="index.html#services">Services</a></li>
@@ -59,19 +63,21 @@
                 </div>
 
             
-                <form action="">
+                <form>
                     <label for="name">Your Name:</label>
-                    <input type="text" name="name" id="name" placeholder="Enter your name">
+                    <input type="text" name="name" id="name" placeholder="Enter your name" autocomplete="name" required>
                     <label for="email">Email:</label>
-                    <input type="email" name="email" id="email" placeholder="Enter your email">
+                    <input type="email" name="email" id="email" placeholder="Enter your email" autocomplete="email" required>
                     <label for="message">Message:</label>
-                    <textarea rows="5" name="message" id="message" placeholder="Tell me about your project"></textarea>
+                    <textarea rows="5" name="message" id="message" placeholder="Tell me about your project" minlength="10" required></textarea>
                     <button type="submit">Send Message</button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
                 </form>
             </div>
         </div>
         </section>
     </main>
 
+    <script src="script.js" defer></script>
 </body>
 </html>

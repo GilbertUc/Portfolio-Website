@@ -48,6 +48,10 @@ header{
     gap: 30px;
 }
 
+.menu-toggle{
+    display: none;
+}
+
 .nav_links li a{
     text-decoration: none;
     color: white;
@@ -116,6 +120,12 @@ main{
     max-width: 500px;
 }
 
+.hero-img img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .neon-text{
     text-shadow: 0px 0 6px #2ec4b6;
     color: #2ec4b6;
@@ -176,6 +186,16 @@ main{
     line-height: 1.5;
     flex: 1;
     align-items: stretch;
+}
+
+.services .cards{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.services .card{
+    margin: 0;
 }
 
 .card:hover{
@@ -499,6 +519,156 @@ main{
     background-color: #53d7c9;
 }
 
+.form-status{
+    margin-top: 12px;
+    color: #2ec4b6;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.form-status:empty{
+    display: none;
+}
+
+.contact form input:focus-visible,
+.contact form textarea:focus-visible,
+.contact form button:focus-visible,
+.menu-toggle:focus-visible,
+a:focus-visible{
+    outline: 2px solid #2ec4b6;
+    outline-offset: 3px;
+}
+
+@media (max-width: 900px){
+    .services .cards{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero{
+        gap: 28px;
+    }
+
+    .hero-content h1{
+        font-size: 46px;
+    }
+}
+
+@media (max-width: 700px){
+    header{
+        gap: 14px;
+        padding: 10px 5%;
+    }
+
+    .logo img{
+        height: 38px;
+    }
+
+    .menu-toggle{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 42px;
+        height: 42px;
+        padding: 9px;
+        border: 1px solid #1b4a3a;
+        border-radius: 8px;
+        background: #062318;
+        cursor: pointer;
+    }
+
+    .menu-toggle span{
+        display: block;
+        width: 100%;
+        height: 2px;
+        border-radius: 2px;
+        background: #2ec4b6;
+    }
+
+    header nav{
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        padding: 0 5%;
+        border-bottom: 1px solid #1b4a3a;
+        background: #04160f;
+        visibility: hidden;
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-8px);
+    }
+
+    header.nav-open nav{
+        padding-top: 12px;
+        padding-bottom: 12px;
+        visibility: visible;
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    .nav_links{
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .nav_links li a{
+        display: block;
+        padding: 12px 0;
+    }
+
+    header > .neonbtn{
+        padding: 9px 10px;
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    main{
+        padding-top: 78px;
+    }
+
+    .hero{
+        flex-direction: column;
+        gap: 24px;
+        padding: 24px 6% 48px;
+        text-align: center;
+    }
+
+    .hero-content h1{
+        font-size: clamp(32px, 9vw, 44px);
+        letter-spacing: -1px;
+    }
+
+    .hero-content p{
+        margin: 18px 0 24px;
+        font-size: 16px;
+    }
+
+    .hero-img{
+        max-width: 420px;
+    }
+
+    .services,
+    .projects{
+        padding: 50px 6%;
+    }
+
+    .services .cards{
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .services .card{
+        padding: 22px;
+    }
+
+    .introtext h2{
+        font-size: 34px;
+    }
+
+}
+
 @media (max-width: 700px){
     .contact{
         padding: 45px 5%;
@@ -524,5 +694,24 @@ main{
 
     .contact form{
         padding: 18px;
+    }
+}
+
+@media (max-width: 380px){
+    header{
+        gap: 8px;
+    }
+
+    .logo img{
+        max-width: 135px;
+    }
+
+    header > .neonbtn{
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .contact-container{
+        padding: 20px 14px;
     }
 }
