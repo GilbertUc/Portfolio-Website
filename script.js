@@ -72,7 +72,7 @@ if (contactForm) {
         }
 
         event.preventDefault();
-        formStatus.textContent = "Thanks for reaching out. I will respond as soon as possible.";
+        formStatus.textContent = "Thank you for your message! I will get back to you as soon as possible.";
     });
 
     nameField.addEventListener("input", function () {

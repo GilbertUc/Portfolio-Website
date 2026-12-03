@@ -4,7 +4,7 @@ html{
 }
 
 section{
-    scroll-margin-top: 70px;
+    scroll-margin-top: 80px;
 }
 
 *{
@@ -12,18 +12,17 @@ section{
     border: none;
     box-sizing: border-box;
     margin: 0;
-    outline: none;
-    transition: all ease 0.5s;
 }
 body{
     background-color: #04160f;
     color: white;
-    
+    font-family: 'Space Grotesk', sans-serif;
+    line-height: 1.6;
 }
 
 header{
     position: fixed;
-    z-index: 100000;
+    z-index: 1000;
     top: 0;
     left: 0;
     display: flex;
@@ -56,7 +55,7 @@ header{
     text-decoration: none;
     color: white;
     font-size: 15px;
-    transition: color ease 0.3s;
+    transition: color 0.3s ease;
     position: relative;
 }
 
@@ -65,7 +64,7 @@ header{
     width: 0;
     height: 2px;
     background-color: #1f9d91;
-    transition: ease 0.3s;
+    transition: width 0.3s ease;
     left: 0;
     position: absolute;
     bottom: -6px;
@@ -80,13 +79,14 @@ header{
 }
 
 .neonbtn{
+    display: inline-block;
     text-decoration: none;
     color: white;
     border: solid #1b4a3a 1px;
     background-color: #1b4a3a;
     border-radius: 10px;
     padding: 10px;
-    transition: ease 0.3s;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
 }
 
 .neonbtn:hover{
@@ -98,7 +98,6 @@ header{
 
 main{
     padding-top: 100px;
-    transition: ease 0.3s;
 }
 .hero{
     display: flex;
@@ -137,13 +136,14 @@ main{
 }
 
 .neonbtninvert{
+    display: inline-block;
     text-decoration: none;
     color: #04160f;
     background-color: #2ec4b6;
     margin-top: 10px;
     padding: 10px 20px;
     border-radius: 8px;
-    transition: all ease 0.3s;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 
 }
 
@@ -182,7 +182,7 @@ main{
     border-radius: 12px;
     padding: 30px;
     margin: 20px;
-    transition: all ease 0.5s;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
     line-height: 1.5;
     flex: 1;
     align-items: stretch;
@@ -231,6 +231,7 @@ main{
     background-color: #1b4a3a;
     border: 1px solid #2b5a4b;
     border-radius: 14px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .projects .card:hover{
@@ -247,12 +248,6 @@ main{
     color: #d7e6e1;
     font-size: 14px;
     line-height: 1.6;
-}
-
-.card .img1{
-    width: 200px;
-    height: 200px;
-    padding-top: 0;
 }
 
 .projects .card img{
@@ -300,13 +295,14 @@ main{
     width: 430px;
     max-width: 100%;
     border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 .about-img img:hover{
     transform: translateY(-6px);
     box-shadow: 0 0 10px #2ec4b6;
 }
 
-.about-content h1{
+.about-content h2{
     max-width: 650px;
     font-size: 38px;
     line-height: 1.15;
@@ -329,7 +325,7 @@ main{
     line-height: 1.7;
 }
 
-.skills h2{
+.skills h3{
     font-size: 16px;
     margin: 20px 0 10px;
 }
@@ -347,6 +343,7 @@ main{
     border-radius: 999px;
     color: #dff8f2;
     font-size: 13px;
+    transition: border-color 0.3s ease, color 0.3s ease;
 }
 
 .skill-list li:hover{
@@ -370,15 +367,13 @@ main{
         justify-content: center;
     }
 
-    .about-content h1{
+    .about-content h2{
         font-size: 34px;
     }
 }
 
 .contact{
-    padding: 140px 5%;
-    padding-bottom: 0px;
-    font-family: 'Space Grotesk', sans-serif;
+    padding: 45px 5% 60px;
 }
 
 .contact-container{
@@ -445,6 +440,20 @@ main{
     padding: 0;
 }
 
+.contact-info .linkedin-icon{
+    display: flex;
+    flex: 0 0 20px;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+    background-color: #2ec4b6;
+    color: #04160f;
+    font-size: 12px;
+    font-weight: 700;
+}
+
 .contact-info a:hover{
     border-color: #2ec4b6;
     color: #dfeae6;
@@ -461,7 +470,7 @@ main{
     letter-spacing: 3px;
 }
 
-.contact-heading h2{
+.contact-heading h1{
     font-size: 38px;
     margin-top: 6px;
 }
@@ -491,6 +500,7 @@ main{
     background-color: #04160f;
     color: white;
     font: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .contact form input:focus,
@@ -513,6 +523,7 @@ main{
     cursor: pointer;
     font: inherit;
     font-weight: 700;
+    transition: background-color 0.3s ease;
 }
 
 .contact form button:hover{
@@ -597,6 +608,7 @@ a:focus-visible{
         opacity: 0;
         pointer-events: none;
         transform: translateY(-8px);
+        transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
     }
 
     header.nav-open nav{
@@ -683,7 +695,7 @@ a:focus-visible{
         gap: 20px;
     }
 
-    .contact-heading h2{
+    .contact-heading h1{
         font-size: 32px;
     }
 
