@@ -356,7 +356,8 @@ main{
 }
 
 .contact{
-    padding: 70px 5%;
+    padding: 140px 5%;
+    padding-bottom: 0px;
     font-family: 'Space Grotesk', sans-serif;
 }
 
