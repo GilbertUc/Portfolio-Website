@@ -94,7 +94,7 @@ header{
     border-color: #2ec4b6;
 }
 
-/* Hero content */
+/* Hero Section */
 
 main{
     padding-top: 100px;
@@ -187,6 +187,7 @@ main{
     flex: 1;
     align-items: stretch;
 }
+/* Services Section */
 
 .services .cards{
     display: grid;
@@ -206,6 +207,7 @@ main{
 .card h3{
     padding-bottom: 10px;
 }
+/* Projects Section */
 
 .projects{
     width: 100%;
@@ -280,6 +282,7 @@ main{
         height: 210px;
     }
 }
+/*About Section*/
 
 .about{
     display: flex;
@@ -324,6 +327,7 @@ main{
     color: #d7e6e1;
     line-height: 1.7;
 }
+/* Skills Section */
 
 .skills h3{
     font-size: 16px;
@@ -371,6 +375,7 @@ main{
         font-size: 34px;
     }
 }
+/* Contact Section */
 
 .contact{
     padding: 45px 5% 60px;
@@ -549,6 +554,7 @@ a:focus-visible{
     outline: 2px solid #2ec4b6;
     outline-offset: 3px;
 }
+/*Responsice Design*/
 
 @media (max-width: 900px){
     .services .cards{
