@@ -49,6 +49,7 @@ var contactForm = document.querySelector(".contact form");
 
 if (contactForm) {
     var nameField = contactForm.querySelector("#name");
+    var emailField = contactForm.querySelector("#email");
     var messageField = contactForm.querySelector("#message");
     var formStatus = contactForm.querySelector("#form-status");
 
@@ -72,7 +73,17 @@ if (contactForm) {
         }
 
         event.preventDefault();
-        formStatus.textContent = "Thank you for your message! I will get back to you as soon as possible.";
+
+        var subject = "Portfolio message from " + nameField.value.trim();
+        var body = "Name: " + nameField.value.trim() +
+            "\nEmail: " + emailField.value.trim() +
+            "\n\nMessage:\n" + messageField.value.trim();
+        var emailLink = "mailto:gilbertnettey79@gmail.com?subject=" +
+            encodeURIComponent(subject) +
+            "&body=" + encodeURIComponent(body);
+
+        formStatus.textContent = "Your email app should open with your message. Press Send there to email me.";
+        window.location.href = emailLink;
     });
 
     nameField.addEventListener("input", function () {
