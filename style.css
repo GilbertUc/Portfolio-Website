@@ -733,3 +733,11 @@ a:focus-visible{
         padding: 20px 14px;
     }
 }
+
+
+
+/* Footer Section */
+footer{
+    padding: 20px 5%;
+    background-color: #04160f;
+}
