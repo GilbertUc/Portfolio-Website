@@ -1,5 +1,6 @@
 
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
+
 html {
   scroll-behavior: smooth;
 }
@@ -14,6 +15,7 @@ section {
   box-sizing: border-box;
   margin: 0;
 }
+
 body {
   background-color: #04160f;
   color: white;
@@ -34,6 +36,7 @@ header {
   border-bottom: 1px solid #1b4a3a;
   background-color: #04160f;
 }
+
 .logo img {
   height: 42px;
   width: auto;
@@ -101,6 +104,7 @@ header {
 main {
   padding-top: 100px;
 }
+
 .hero {
   display: flex;
   align-items: center;
@@ -110,9 +114,10 @@ main {
   min-height: 560px;
   gap: 48px;
 }
+
 .hero-content {
-    flex: 1;
-    max-width: 620px;
+  flex: 1;
+  max-width: 620px;
 }
 
 .hero-content h1 {
@@ -138,6 +143,7 @@ main {
   text-shadow: 0px 0 6px #2ec4b6;
   color: #2ec4b6;
 }
+
 .hero-content p {
   font-size: 17px;
   margin: 22px 0;
@@ -173,33 +179,15 @@ main {
 .introtext {
   letter-spacing: 3px;
 }
+
 .introtext p {
   font-size: 10px;
 }
+
 .introtext h2 {
   font-size: 40px;
 }
 
-.cards {
-  display: flex;
-  gap: 25px;
-  justify-content: center;
-  align-items: stretch;
-  margin-top: 20px;
-}
-
-.card {
-  background-color: #04160f;
-  border-radius: 12px;
-  padding: 30px;
-  margin: 20px;
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
-  line-height: 1.5;
-  flex: 1;
-  align-items: stretch;
-}
 /* Services Section */
 
 .services .cards {
@@ -209,8 +197,17 @@ main {
   margin-top: 20px;
 }
 
+.card {
+  background-color: #04160f;
+  border-radius: 12px;
+  padding: 30px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  line-height: 1.5;
+}
+
 .services .card {
-  margin: 0;
   min-width: 0;
 }
 
@@ -222,6 +219,7 @@ main {
 .card h3 {
   padding-bottom: 10px;
 }
+
 /* Projects Section */
 
 .projects {
@@ -243,7 +241,6 @@ main {
   flex-direction: column;
   gap: 10px;
   min-width: 0;
-  margin: 0;
   padding: 20px;
   background-color: #1b4a3a;
   border: 1px solid #2b5a4b;
@@ -271,6 +268,7 @@ main {
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
+
 .projects .card img {
   display: block;
   width: 100%;
@@ -291,6 +289,7 @@ main {
   padding: 70px 5%;
   background-color: #062318;
 }
+
 .about-img img {
   width: 430px;
   max-width: 100%;
@@ -299,6 +298,7 @@ main {
     transform 0.3s ease,
     box-shadow 0.3s ease;
 }
+
 .about-img img:hover {
   transform: translateY(-6px);
   box-shadow: 0 0 10px #2ec4b6;
@@ -326,6 +326,7 @@ main {
   color: #d7e6e1;
   line-height: 1.7;
 }
+
 /* Skills Section */
 
 .skills h3 {
@@ -539,21 +540,10 @@ a:focus-visible {
   outline: 2px solid #2ec4b6;
   outline-offset: 3px;
 }
+
 /*Responsice Design*/
 
 @media (max-width: 1000px) {
-
-  .services .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .projects .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .projects .card img {
-    height: 175px;
-  }
 
   .hero {
     gap: 28px;
@@ -690,46 +680,50 @@ a:focus-visible {
     padding: 50px 5%;
   }
 
-  .services .cards,
+  .services .cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
   .projects .cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 14px;
   }
 
   .services .card {
-    padding: 16px;
+    padding: 22px;
   }
 
   .services .card h3 {
-    font-size: 15px;
+    font-size: 18px;
   }
 
   .services .card p {
-    font-size: 12px;
-    line-height: 1.5;
+    font-size: 15px;
+    line-height: 1.65;
   }
 
   .projects .card {
-    padding: 12px;
-    gap: 8px;
+    padding: 14px;
+    gap: 9px;
   }
 
   .projects .card img {
-    height: 120px;
+    height: 145px;
   }
 
   .projects .card h3 {
-    font-size: 14px;
-    line-height: 1.35;
+    font-size: 15px;
+    line-height: 1.4;
   }
 
   .projects .card p {
-    font-size: 11px;
-    line-height: 1.5;
+    font-size: 12px;
+    line-height: 1.55;
   }
 
   .projects .project-status {
-    font-size: 10px;
+    font-size: 11px;
     padding: 3px 7px;
   }
 
@@ -789,7 +783,6 @@ a:focus-visible {
 
 @media (max-width: 360px) {
 
-  .services .cards,
   .projects .cards {
     grid-template-columns: 1fr;
   }
@@ -815,97 +808,98 @@ a:focus-visible {
   }
 }
 
-/* Footer Section */
-footer {
-  padding: 20px 5%;
-  background-color: #04160f;
-}
+/* TABLET RESPONSIVE DESIGN */
 
-@media (max-width: 600px) {
+@media (min-width: 701px) and (max-width: 1224px) {
 
-  .services .card,
+  .services .cards,
+  .projects .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .services .card {
+    padding: 24px;
+  }
+
+  .services .card h3 {
+    font-size: 19px;
+  }
+
+  .services .card p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .projects {
+    padding: 60px 5%;
+  }
+
   .projects .card {
-    aspect-ratio: 1 / 2;
-    height: auto;
-    min-height: 0;
-    padding: 12px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    gap: 7px;
-    overflow: visible;
+    padding: 20px;
+    gap: 12px;
   }
 
   .projects .card img {
-    width: 100%;
-    height: 38%;
-    min-height: 0;
-    flex-shrink: 0;
-    object-fit: cover;
-    border-radius: 8px;
+    height: 180px;
   }
 
-  .services .card h3,
   .projects .card h3 {
-    font-size: clamp(11px, 3vw, 14px);
-    line-height: 1.3;
+    font-size: 18px;
   }
 
-  .services .card p,
   .projects .card p {
-    font-size: clamp(9px, 2.5vw, 11px);
-    line-height: 1.4;
-    overflow: visible;
+    font-size: 14px;
+    line-height: 1.6;
   }
 
-  .services .card *,
-  .projects .card * {
-    max-width: 100%;
+  .projects .project-status {
+    font-size: 12px;
   }
 }
-/* TABLET RESPONSIVE DESIGN */
-@media (min-width: 601px) and (max-width: 1224px) {
 
-    .projects {
-        padding: 60px 5%;
-    }
+/* SMALL PHONES */
 
-    .projects .cards {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 22px;
-        width: 100%;
-    }
+@media (max-width: 400px) {
 
-    .projects .card {
-        width: 100%;
-        height: 100%;
-        padding: 18px;
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-        border-radius: 12px;
-    }
+  .projects .cards {
+    gap: 10px;
+  }
 
-    .projects .card img {
-        width: 100%;
-        height: 180px;
-        object-fit: cover;
-        border-radius: 8px;
-    }
+  .projects .card {
+    padding: 10px;
+    gap: 7px;
+  }
 
-    .projects .card h3 {
-        font-size: 17px;
-        line-height: 1.4;
-    }
+  .projects .card img {
+    height: 110px;
+  }
 
-    .projects .card p {
-        font-size: 13px;
-        line-height: 1.6;
-    }
+  .projects .card h3 {
+    font-size: 14px;
+  }
 
-    .projects .project-status {
-        font-size: 12px;
-        margin-top: auto;
-    }
+  .projects .card p {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .services .card {
+    padding: 18px;
+  }
+
+  .services .card h3 {
+    font-size: 17px;
+  }
+
+  .services .card p {
+    font-size: 14px;
+  }
+}
+
+/* Footer Section */
+
+footer {
+  padding: 20px 5%;
+  background-color: #04160f;
 }
